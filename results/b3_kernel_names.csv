@@ -1,0 +1,9 @@
+forma,kernels
+4088x4088x4088,"ampere_s1688gemm_fp16_128x128_ldg8_stages_32x1_nn|ampere_sgemm_64x64_nn"
+4095x4095x4095,"ampere_sgemm_64x64_nn|void cutlass::Kernel2<cutlass_75_tensorop_s1688gemm_f16_256x128_nn_align1>(T1::Params)"
+4096x4096x4096,"ampere_s1688gemm_fp16_128x128_ldg8_stages_32x1_nn|ampere_sgemm_64x64_nn"
+4097x4097x4097,"ampere_sgemm_64x64_nn|void cutlass::Kernel2<cutlass_75_tensorop_s1688gemm_f16_256x128_nn_align1>(T1::Params)"
+4100x4100x4100,"ampere_sgemm_64x64_nn|void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_f16_256x128_32x3_nn_align2>(T1::Params)"
+4104x4104x4104,"ampere_s1688gemm_fp16_128x128_ldg8_stages_32x1_nn|ampere_sgemm_64x64_nn"
+4096x4096x4095,"ampere_sgemm_64x64_nn|void cutlass::Kernel2<cutlass_75_tensorop_s1688gemm_f16_256x128_nn_align1>(T1::Params)"
+4096x4096x4097,"ampere_sgemm_64x64_nn|void cutlass::Kernel2<cutlass_75_tensorop_s1688gemm_f16_256x128_nn_align1>(T1::Params)"

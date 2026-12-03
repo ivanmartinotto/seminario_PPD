@@ -1,0 +1,69 @@
+sm__inst_executed_pipe_tensor                                               Counter         inst            # of warp instructions executed by tensor pipe [DEPRECATED: use       
+                                                                                                            sm__inst_executed_pipe_tensor_v2 instead]                             
+sm__inst_executed_pipe_tensor_op_hmma                                       Counter         inst            # of warp instructions executed by tensor pipe (HMMA/QMMA ops)        
+                                                                                                            [DEPRECATED: use sm__inst_executed_pipe_tensor_op_hmma_v2 instead]    
+sm__inst_executed_pipe_tensor_op_hmma_v2                                    Counter         inst            # of warp instructions executed by tensor pipe (HMMA/QMMA ops)        
+sm__inst_executed_pipe_tensor_op_imma                                       Counter         inst            # of warp instructions executed by tensor pipe (IMMA/BMMA ops)        
+                                                                                                            [DEPRECATED: use sm__inst_executed_pipe_tensor_op_imma_v2 instead]    
+sm__inst_executed_pipe_tensor_op_imma_v2                                    Counter         inst            # of warp instructions executed by tensor pipe (IMMA/BMMA ops)        
+sm__inst_executed_pipe_tensor_v2                                            Counter         inst            # of warp instructions executed by tensor pipe                        
+sm__ops_path_tensor_src_bf16_dst_fp32                                       Counter                         # of math ops executed in Tensor path with source BF16 and            
+sm__ops_path_tensor_src_bf16_dst_fp32_sparsity_off                          Counter                         # of math ops executed in Tensor path with source BF16 and            
+sm__ops_path_tensor_src_bf16_dst_fp32_sparsity_on                           Counter                         # of math ops executed in Tensor path with source BF16 and            
+sm__ops_path_tensor_src_fp16_dst_fp16                                       Counter                         # of math ops executed in Tensor path with source FP16 and            
+sm__ops_path_tensor_src_fp16_dst_fp16_sparsity_off                          Counter                         # of math ops executed in Tensor path with source FP16 and            
+sm__ops_path_tensor_src_fp16_dst_fp16_sparsity_on                           Counter                         # of math ops executed in Tensor path with source FP16 and            
+sm__ops_path_tensor_src_fp16_dst_fp32                                       Counter                         # of math ops executed in Tensor path with source FP16 and            
+sm__ops_path_tensor_src_fp16_dst_fp32_sparsity_off                          Counter                         # of math ops executed in Tensor path with source FP16 and            
+sm__ops_path_tensor_src_fp16_dst_fp32_sparsity_on                           Counter                         # of math ops executed in Tensor path with source FP16 and            
+sm__ops_path_tensor_src_fp64                                                Counter                         # of math ops executed in Tensor path with source FP64                
+sm__ops_path_tensor_src_fp8                                                 Counter                         # of math ops executed in Tensor path with source FP8                 
+sm__ops_path_tensor_src_fp8_sparsity_off                                    Counter                         # of math ops executed in Tensor path with source FP8 with sparsity   
+sm__ops_path_tensor_src_fp8_sparsity_on                                     Counter                         # of math ops executed in Tensor path with source FP8 with sparsity on
+sm__ops_path_tensor_src_int1                                                Counter                         # of math ops executed in Tensor path with source INT1                
+sm__ops_path_tensor_src_int4                                                Counter                         # of math ops executed in Tensor path with source INT4                
+sm__ops_path_tensor_src_int4_sparsity_off                                   Counter                         # of math ops executed in Tensor path with source INT4 with sparsity  
+sm__ops_path_tensor_src_int4_sparsity_on                                    Counter                         # of math ops executed in Tensor path with source INT4 with sparsity  
+sm__ops_path_tensor_src_int8                                                Counter                         # of math ops executed in Tensor path with source INT8                
+sm__ops_path_tensor_src_int8_sparsity_off                                   Counter                         # of math ops executed in Tensor path with source INT8 with sparsity  
+sm__ops_path_tensor_src_int8_sparsity_on                                    Counter                         # of math ops executed in Tensor path with source INT8 with sparsity  
+sm__ops_path_tensor_src_tf32_dst_fp32                                       Counter                         # of math ops executed in Tensor path with source TF32 and            
+sm__ops_path_tensor_src_tf32_dst_fp32_sparsity_off                          Counter                         # of math ops executed in Tensor path with source TF32 and            
+sm__ops_path_tensor_src_tf32_dst_fp32_sparsity_on                           Counter                         # of math ops executed in Tensor path with source TF32 and            
+sm__pipe_tensor_cycles_active                                               Counter         cycle           # of cycles where tensor pipe was active [DEPRECATED: use             
+                                                                                                            sm__pipe_tensor_cycles_active_v2 instead]                             
+sm__pipe_tensor_cycles_active_v2                                            Counter         cycle           # of cycles where tensor pipe was active                              
+sm__pipe_tensor_op_hmma_cycles_active                                       Counter         cycle           # of cycles where tensor pipe was active (HMMA/QMMA ops) [DEPRECATED: 
+                                                                                                            use sm__pipe_tensor_op_hmma_cycles_active_v2 instead]                 
+sm__pipe_tensor_op_hmma_cycles_active_v2                                    Counter         cycle           # of cycles where tensor pipe was active (HMMA/QMMA ops)              
+sm__pipe_tensor_op_imma_cycles_active                                       Counter         cycle           # of cycles where tensor pipe was active (IMMA/BMMA ops) [DEPRECATED: 
+                                                                                                            use sm__pipe_tensor_op_imma_cycles_active_v2 instead]                 
+sm__pipe_tensor_op_imma_cycles_active_v2                                      Counter         cycle           # of cycles where tensor pipe was active (IMMA/BMMA ops)              
+smsp__average_inst_executed_pipe_tensor_op_hmma_per_warp                      Ratio           inst/warp       average # of instructions executed by pipe tensor_op_hmma per warp    
+smsp__average_inst_executed_pipe_tensor_op_imma_per_warp                      Ratio           inst/warp       average # of instructions executed by pipe tensor_op_imma per warp    
+smsp__inst_executed_pipe_tensor                                               Counter         inst            # of warp instructions executed by tensor pipe [DEPRECATED: use       
+                                                                                                              smsp__inst_executed_pipe_tensor_v2 instead]                           
+smsp__inst_executed_pipe_tensor_op_hmma                                       Counter         inst            # of warp instructions executed by tensor pipe (HMMA/QMMA ops)        
+                                                                                                              [DEPRECATED: use smsp__inst_executed_pipe_tensor_op_hmma_v2 instead]  
+smsp__inst_executed_pipe_tensor_op_hmma_v2                                    Counter         inst            # of warp instructions executed by tensor pipe (HMMA/QMMA ops)        
+smsp__inst_executed_pipe_tensor_op_imma                                       Counter         inst            # of warp instructions executed by tensor pipe (IMMA/BMMA ops)        
+                                                                                                              [DEPRECATED: use smsp__inst_executed_pipe_tensor_op_imma_v2 instead]  
+smsp__inst_executed_pipe_tensor_op_imma_v2                                    Counter         inst            # of warp instructions executed by tensor pipe (IMMA/BMMA ops)        
+smsp__inst_executed_pipe_tensor_v2                                            Counter         inst            # of warp instructions executed by tensor pipe                        
+smsp__ops_path_tensor_src_bf16_dst_fp32                                       Counter                         # of math ops executed in Tensor path with source BF16 and            
+smsp__ops_path_tensor_src_bf16_dst_fp32_sparsity_off                          Counter                         # of math ops executed in Tensor path with source BF16 and            
+smsp__ops_path_tensor_src_bf16_dst_fp32_sparsity_on                           Counter                         # of math ops executed in Tensor path with source BF16 and            
+smsp__ops_path_tensor_src_fp16_dst_fp16                                       Counter                         # of math ops executed in Tensor path with source FP16 and            
+smsp__ops_path_tensor_src_fp16_dst_fp16_sparsity_off                          Counter                         # of math ops executed in Tensor path with source FP16 and            
+smsp__ops_path_tensor_src_fp16_dst_fp16_sparsity_on                           Counter                         # of math ops executed in Tensor path with source FP16 and            
+smsp__ops_path_tensor_src_fp16_dst_fp32                                       Counter                         # of math ops executed in Tensor path with source FP16 and            
+smsp__ops_path_tensor_src_fp16_dst_fp32_sparsity_off                          Counter                         # of math ops executed in Tensor path with source FP16 and            
+smsp__ops_path_tensor_src_fp16_dst_fp32_sparsity_on                           Counter                         # of math ops executed in Tensor path with source FP16 and            
+smsp__ops_path_tensor_src_fp8                                                 Counter                         # of math ops executed in Tensor path with source FP8                 
+smsp__ops_path_tensor_src_fp8_sparsity_off                                    Counter                         # of math ops executed in Tensor path with source FP8 with sparsity   
+smsp__ops_path_tensor_src_fp8_sparsity_on                                     Counter                         # of math ops executed in Tensor path with source FP8 with sparsity on
+smsp__ops_path_tensor_src_int1                                                Counter                         # of math ops executed in Tensor path with source INT1                
+smsp__ops_path_tensor_src_int4                                                Counter                         # of math ops executed in Tensor path with source INT4                
+smsp__ops_path_tensor_src_int4_sparsity_off                                   Counter                         # of math ops executed in Tensor path with source INT4 with sparsity  
+smsp__ops_path_tensor_src_int4_sparsity_on                                    Counter                         # of math ops executed in Tensor path with source INT4 with sparsity  
+smsp__ops_path_tensor_src_int8                              

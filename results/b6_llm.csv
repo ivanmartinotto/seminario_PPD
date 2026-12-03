@@ -1,0 +1,4 @@
+model,format,load_ok,vram_peak_gib,weights_gib,prefill_ms_512,decode_tok_s_256,perplexity_wikitext2,error
+Qwen/Qwen2.5-1.5B-Instruct,fp16,1,5.776,2.875,77.80,67.61,9.5382,
+Qwen/Qwen2.5-1.5B-Instruct,int8,1,4.563,1.662,81.44,20.28,9.5867,
+Qwen/Qwen2.5-1.5B-Instruct,nf4,1,3.975,1.074,112.27,58.48,10.3016,

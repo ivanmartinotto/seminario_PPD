@@ -1,0 +1,2 @@
+regime,epochs,batch,s_por_epoca_mediana,s_gpu_por_epoca_mediana,imagens_por_s,imagens_por_s_gpu,fracao_do_tempo_na_gpu,vram_pico_gib,acuracia_teste_pct,tf32_ligado,scaler_final
+amp_fp16,2,256,16.460,16.223,3032.8,3077.2,0.986,1.433,45.37,1,524288.0

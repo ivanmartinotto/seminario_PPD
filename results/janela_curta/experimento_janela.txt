@@ -1,0 +1,17 @@
+kernel                              r1        r2        r3   spread
+K1_sgemm_naive                 238.149   246.778   244.829    3.62%
+K2_sgemm_tiled                  62.011    62.923    63.980    3.18%
+K3_wmma_naive                   31.001    31.304    30.548    2.47%
+K3h_wmma_naive_acc16            31.183    31.471    30.636    2.72%
+K4_wmma_tiled                   10.694    10.695    10.691    0.03%
+C1_cublas_fp32_pedantic         37.037    37.901    37.996    2.59%
+C2_cublas_tf32                  15.249    15.279    15.529    1.83%
+C3_cublas_fp16_acc32             8.061     7.858     7.607    5.96%  >5%
+C4_cublas_fp16_acc16             5.040     5.389     5.384    6.93%  >5%
+C5_cublas_bf16_acc32             8.247     7.563     7.551    9.21%  >5%
+C6_cublas_int8_acc32i            2.247     2.221     2.379    7.10%  >5%
+C7_cublasLt_fp8_e4m3             3.881     3.893     3.815    2.04%
+
+spread mediano=2.95%  max=9.21%  acima de 5%: 4/12
+
+[exited with code 0]

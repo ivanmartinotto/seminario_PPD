@@ -50,7 +50,6 @@ make sass                            # instruções HMMA no binário
 ```bash
 .venv/bin/pip install torch transformers accelerate bitsandbytes datasets torchvision
 .venv/bin/python python/b6_llm_quant.py --model Qwen/Qwen2.5-1.5B-Instruct
-.venv/bin/python python/b6_llm_quant.py --model Qwen/Qwen2.5-7B-Instruct --big-demo --no-ppl
 .venv/bin/python python/b7_amp_training.py --epochs 3
 # demonstração forçada do loss scaling dinâmico (escala inicial alta de propósito)
 .venv/bin/python python/b7_amp_training.py --regimes amp_fp16 --epochs 2 \
@@ -68,7 +67,7 @@ make sass                            # instruções HMMA no binário
 | B3 | Sensibilidade ao formato da matriz (regra dos múltiplos de 8) | `results/b3_shapes.csv` |
 | B4 | Erro numérico por formato e crescimento do erro com K; faixa dinâmica | `results/b4_numerics.csv`, `results/b4_range_demo.txt` |
 | B5 | Prova com Nsight Compute: instruções HMMA/IMMA por kernel | `results/b5_ncu.csv`, `results/ncu/` |
-| B6 | (opcional) LLM em FP16 / INT8 / NF4: VRAM, latência, tokens/s, perplexidade | `results/b6_llm.csv` |
+| B6 | LLM (Qwen2.5-1.5B) em FP16 / INT8 / NF4: VRAM, prefill, tokens/s, perplexidade | `results/b6_llm.csv` |
 | B7 | ResNet-18 / CIFAR-10 em FP32 / AMP FP16 / AMP BF16 | `results/b7_amp.csv` |
 
 ### Kernels próprios

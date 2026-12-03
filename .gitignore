@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# .gitignore — mantém no repositório apenas o que sustenta a apresentação:
+# código-fonte dos benchmarks, dados medidos (CSV/TXT), gráficos e os
+# documentos que explicam os resultados.
+# ---------------------------------------------------------------------------
+
+# Especificação da tarefa (documento de trabalho, não é entregável)
+spec_claude_code.md
+
+# Ambiente Python (~7 GB: torch, CUDA wheels, transformers)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Binários compilados — reproduzíveis com `make`
+bin/
+
+# Datasets baixados (CIFAR-10 ~340 MB; pesos de LLM vão para ~/.cache/huggingface)
+data/
+
+# Relatórios binários de profiling.
+# Os NÚMEROS que eles produziram estão versionados em formato texto:
+#   results/b5_ncu.csv          <- tabela consolidada do Nsight Compute
+#   results/ncu/b5_raw.csv      <- CSV bruto do ncu
+#   results/b3_kernel_names.csv <- nomes de kernel extraídos com nsys
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+results/ncu/tmp/
+results/nsys/
+
+# Saída de console: o conteúdo relevante está destilado no RESULTS.md, e os
+# logs do B6/B7 estão poluídos com barras de progresso de download.
+*.log
+
+# Arquivos de controle da telemetria
+results/.telemetry_*.pid
+
+# Arquivo de stderr do ncu (vazio quando a coleta funciona)
+results/ncu/b5_stderr.txt
